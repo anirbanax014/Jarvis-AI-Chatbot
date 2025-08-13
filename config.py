@@ -1,0 +1,2 @@
+# Gemini API key
+GEMINI_API_KEY = "AIzaSyBRLpLAfMV6859r798PlGr_cWsMvr_gQQ8"
